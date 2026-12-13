@@ -1,0 +1,7 @@
+# The browser UI in void-game/frontend is plain HTML/CSS/JS (the Flask app only
+# serves an unchanged template), so it is published as a static site.
+# The build copies the page and its /static assets into a flat publish folder.
+# The Java WebSocket backend (void-game/backend) is not part of this deploy.
+[build]
+  command = "rm -rf dist && mkdir -p dist && cp void-game/frontend/templates/index.html dist/index.html && cp -R void-game/frontend/static dist/static"
+  publish = "dist"
