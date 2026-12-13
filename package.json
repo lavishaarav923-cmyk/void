@@ -1,0 +1,14 @@
+{
+  "name": "void-game",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build:static": "rm -rf dist && mkdir -p dist && cp void-game/frontend/templates/index.html dist/index.html && cp -R void-game/frontend/static dist/static"
+  },
+  "dependencies": {
+    "@netlify/server": "^0.2.1"
+  }
+}
